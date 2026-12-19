@@ -5,6 +5,11 @@ Homelab doméstico montado en una **Raspberry Pi 4** con **Docker Compose**. Hac
 - 🛡️ **Bloquea anuncios y rastreadores** en la red local con **Pi-hole**, que funciona como servidor DNS.
 - 📊 **Monitoriza la Raspberry en tiempo real** (CPU, RAM, disco, red y temperatura) con **Prometheus + Grafana**.
 
+<p align="center">
+  <img src="screenshots/IMG_5634.jpg" alt="Raspberry Pi 4 en su caja" width="48%">
+  <img src="screenshots/IMG_5636.jpg" alt="Raspberry Pi 4 por dentro" width="48%">
+</p>
+
 ## 🧱 Arquitectura
 
 ```mermaid
