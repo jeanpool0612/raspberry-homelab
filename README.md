@@ -5,8 +5,6 @@ Homelab doméstico montado en una **Raspberry Pi 4** con **Docker Compose**. Hac
 - 🛡️ **Bloquea anuncios y rastreadores** en la red local con **Pi-hole**, que funciona como servidor DNS.
 - 📊 **Monitoriza la Raspberry en tiempo real** (CPU, RAM, disco, red y temperatura) con **Prometheus + Grafana**.
 
-![Raspberry Pi 4](screenshots/01-raspberry.jpg)
-
 ## 🧱 Arquitectura
 
 ```mermaid
@@ -70,25 +68,38 @@ docker ps
 
 ## 📸 Capturas
 
-**Los 4 contenedores funcionando**
-![docker ps](screenshots/04-docker-ps.png)
+**Los 4 contenedores funcionando** (`docker ps`)
 
-**Grafana: monitorización de la Raspberry**
-![Grafana](screenshots/09-grafana-dashboard.png)
+<p align="center"><img src="screenshots/Captura%20desde%202026-12-19%2018-44-07.png" alt="docker ps" width="100%"></p>
 
-**Pi-hole: panel de control**
-![Pi-hole](screenshots/06-pihole-dashboard.png)
+**Grafana: monitorización de la Raspberry** (dashboard Node Exporter Full)
+
+<p align="center"><img src="screenshots/7.png" alt="Grafana dashboard" width="100%"></p>
+
+**Pi-hole: panel de control con tráfico real**
+
+<p align="center"><img src="screenshots/8.png" alt="Pi-hole dashboard" width="100%"></p>
 
 **Pi-hole: dominios de publicidad bloqueados**
-![Query log](screenshots/07-pihole-query-log.png)
+
+<p align="center"><img src="screenshots/9.png" alt="Pi-hole query log" width="100%"></p>
 
 <details>
 <summary>Más capturas del proceso</summary>
 
-![SSH](screenshots/02-ssh.png)
-![Docker hello-world](screenshots/03-docker-hello-world.png)
-![Pi-hole login](screenshots/05-pihole-login.png)
-![Grafana login](screenshots/08-grafana-login.png)
+<table>
+<tr>
+<td align="center"><img src="screenshots/2.png" alt="SSH" width="420"><br><sub>Conexión por SSH</sub></td>
+<td align="center"><img src="screenshots/1.png" alt="Docker hello-world" width="420"><br><sub>Docker funcionando</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="screenshots/4.png" alt="Pi-hole login" width="420"><br><sub>Login de Pi-hole</sub></td>
+<td align="center"><img src="screenshots/6.png" alt="Grafana login" width="420"><br><sub>Login de Grafana</sub></td>
+</tr>
+<tr>
+<td align="center" colspan="2"><img src="screenshots/5.png" alt="Pi-hole recién instalado" width="420"><br><sub>Pi-hole recién instalado</sub></td>
+</tr>
+</table>
 </details>
 
 ## 🧠 Qué he aprendido
